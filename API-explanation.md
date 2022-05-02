@@ -1,7 +1,7 @@
 ## Explanation of API Calls
 
 ### API Calls made via Django
-
+1. API Call made when a new user using the app signs up
 * URL - /create_user
 * POST Request 
 * .. code-block:: JSON
