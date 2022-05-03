@@ -12,6 +12,7 @@
 >         "email": "<Email of the user>",
 >         "role": "<Role of the user (Patient or doctor)>",
 >     }
+.. code-block:: JSON
 > * Response - 200 OK
 > *.. code-block:: JSON
 >     {
