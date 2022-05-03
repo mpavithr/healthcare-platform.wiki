@@ -25,7 +25,16 @@ The user will be taken to an appropriate user page (the second page of the appli
 
 If the user is a doctor, he will be able to view all the patients. If the user is a patient, he will be able to view all the doctors. There will be chat and device buttons and when clicking on their buttons, the user will be taken to different pages corresponding to the button clicked.
 
+When the user is a doctor:
+
 <img width="375" alt="doctor_homepage" src="https://user-images.githubusercontent.com/42751267/165420596-88afc2fb-a7d4-43bc-b878-21a30e0beceb.PNG">
 
 <img width="378" alt="doctor_2" src="https://user-images.githubusercontent.com/42751267/165420613-b7d9dbdc-754c-4f89-98c3-1abd007c9b42.PNG">
 
+When the user is a patient:
+
+<img width="375" alt="patient1" src="https://user-images.githubusercontent.com/42751267/166586216-67028d8d-3bbe-43ec-845f-f5f114fb5291.PNG">
+
+<img width="375" alt="patient2" src="https://user-images.githubusercontent.com/42751267/166586217-b7d42313-0e23-4fa0-b64c-49d04028ecb7.PNG">
+
+P.S. Ignore the weird doctor names
