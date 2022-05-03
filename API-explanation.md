@@ -22,4 +22,70 @@
 >         "user_id": "<user id of the user in firebase database>",
 >     }
 
+2. API Call made when a user logs in to the application 
+> * URL - /get_user
+> * POST Request 
 
+>     {
+>         "user_id": "<user id of the user in firebase database>",
+>     }
+
+> Response - 200 OK
+
+>     {
+>         "message": "<Success>",
+>         "user_id": "<user id of the user in userbase database>",
+>         "first_name": "<First name of the user>",
+>         "last_name": "<Last name of the user>",
+>         "role": "<Role of the user (Patient or doctor)>",
+>     }
+
+3. API Call made when a doctor accesses homepage of the application
+> * URL - /get_patients
+> * GET Request 
+
+> Response - 200 OK
+
+>     {
+>         "id": "<user id of patient in firebase database>",
+>         "first_name": "<First name of the patient>",
+>         "last_name": "<Last name of the patient>",
+>         "phone_number": "<Phone number of the patient>",
+>         "address": "<Address of the patient>",
+>         "medical_condition": "<Medical condition of the patient>",
+>         "measurements": "<Links to measurement table entries of corresponding patient>",
+>     }
+
+4. API Call made when a patient accesses homepage of the application
+> * URL - /get_doctors
+> * GET Request 
+
+> Response - 200 OK
+
+>     {
+>         "id": "<user id of doctor in firebase database>",
+>         "first_name": "<First name of the doctor>",
+>         "last_name": "<Last name of the doctor>",
+>         "phone_number": "<Phone number of the doctor>",
+>         "address": "<Address of the doctor>",
+>         "speciality": "<Speciality of the doctor>",
+>     }
+
+5. API Call made when a patient enters their measurement
+> * URL - /create_patient_device_measurement
+> * POST Request 
+
+>     {
+>         "patient_id": "<user id of patient in the firebase database>",
+>         "machine_id": "<Machine id of device to identify what instrument was used>",
+>         "date_assigned": "<Date the doctor asked the patient to record measurement>",
+>         "date_returned": "<Date the patient is returning the measurement>",
+>         "measurement": "<Measurement self recorded by the patient>",
+>     }
+
+
+> Response - 200 OK
+
+>     {
+>         "message": "<Success>",
+>     }
