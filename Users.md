@@ -7,9 +7,9 @@ If they do not have an account, they can create an account by filling in their u
 
 <img width="378" alt="signup2" src="https://user-images.githubusercontent.com/42751267/166584973-86a630ce-3359-4f55-a597-280655871d72.PNG">
 
-<img width="960" alt="login" src="https://user-images.githubusercontent.com/42751267/166584969-145708d3-9398-4394-9636-39a3a46900cc.PNG">
-
 <img width="379" alt="login1" src="https://user-images.githubusercontent.com/42751267/166584970-8d485518-a2f5-45ee-86bb-ace0d7f7c0f2.PNG">
+
+<img width="376" alt="login2" src="https://user-images.githubusercontent.com/42751267/166585486-8c67b285-b4d9-4aaa-8844-9e8d175683c0.PNG">
 
 
 ### Backend 
