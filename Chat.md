@@ -1,5 +1,3 @@
-<img width="378" alt="chat" src="https://user-images.githubusercontent.com/42751267/165420633-54ec4c89-7080-467d-9c88-9dcc860f606d.PNG">
-
 All chat rooms and chat messages are stored on the firebase database. This is a real time chat app.
 
 ### How chat rooms are created
