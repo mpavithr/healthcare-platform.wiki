@@ -22,6 +22,8 @@ Same applies for patients. A patient can click on a chat button corresponding to
 
 There will be a chat database on Firebase.
 
+Each collection item is a unique chat room. Each document is a chat message belonging to a particular chat room.
+
 <img width="890" alt="chatdatabase" src="https://user-images.githubusercontent.com/42751267/166587858-242eeef9-81ad-462c-880e-b21438ee35f2.PNG">
 
 ## Chat screenshots
