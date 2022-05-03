@@ -3,9 +3,14 @@
 Within the home page, a user can use their email adress and password to sign in. There will be a button to sign in. When the button is pressed, it will take them to the homepage. 
 If they do not have an account, they can create an account by filling in their user details after clicking the register button. Registering will store the email id and password in user authentication table on Firebase. Now when a user signs in, Firebase will check if the particular sign in details are registered in the system.
 
-<img width="960" alt="signup" src="https://user-images.githubusercontent.com/42751267/165420526-1c1b8343-4f1e-42a9-89cd-a6de39d64f83.PNG">
+<img width="376" alt="signup1" src="https://user-images.githubusercontent.com/42751267/166584972-7c4f1821-7306-4cca-a0c9-4b62e80f7977.PNG">
 
-<img width="960" alt="login" src="https://user-images.githubusercontent.com/42751267/165420554-c7a6986e-35a5-4087-b3f6-6ae986a7c8cf.PNG">
+<img width="378" alt="signup2" src="https://user-images.githubusercontent.com/42751267/166584973-86a630ce-3359-4f55-a597-280655871d72.PNG">
+
+<img width="960" alt="login" src="https://user-images.githubusercontent.com/42751267/166584969-145708d3-9398-4394-9636-39a3a46900cc.PNG">
+
+<img width="379" alt="login1" src="https://user-images.githubusercontent.com/42751267/166584970-8d485518-a2f5-45ee-86bb-ace0d7f7c0f2.PNG">
+
 
 ### Backend 
 
