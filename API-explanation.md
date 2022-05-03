@@ -1,6 +1,4 @@
-## Explanation of API Calls
-
-### API Calls made via Django - [check out the code here](https://github.com/mpavithr/Patient-Monitoring-System-with-Django/tree/master/user)
+## API Calls made via Django - [check out the code here](https://github.com/mpavithr/Patient-Monitoring-System-with-Django/tree/master/user)
 
 1. API Call made when a new user using the app signs up
 > * URL - /create_user
