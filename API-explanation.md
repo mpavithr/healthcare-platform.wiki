@@ -21,7 +21,7 @@
 >         "user_id": "<user id of the user in firebase database>",
 >     }
 
-**2. API Call made when a user logs in to the application **
+**2. API Call made when a user logs in to the application**
 > * URL - /get_user
 > * POST Request 
 
