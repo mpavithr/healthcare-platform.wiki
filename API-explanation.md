@@ -1,6 +1,6 @@
 ## API Calls made via Django - [check out the code here](https://github.com/mpavithr/Patient-Monitoring-System-with-Django/tree/master/user)
 
-1. API Call made when a new user using the app signs up
+**1. API Call made when a new user using the app signs up**
 > * URL - /create_user
 > * POST Request 
 
@@ -21,7 +21,7 @@
 >         "user_id": "<user id of the user in firebase database>",
 >     }
 
-2. API Call made when a user logs in to the application 
+**2. API Call made when a user logs in to the application **
 > * URL - /get_user
 > * POST Request 
 
@@ -39,7 +39,7 @@
 >         "role": "<Role of the user (Patient or doctor)>",
 >     }
 
-3. API Call made when a doctor accesses homepage of the application
+**3. API Call made when a doctor accesses homepage of the application**
 > * URL - /get_patients
 > * GET Request 
 
@@ -55,7 +55,7 @@
 >         "measurements": "<Links to measurement table entries of corresponding patient>",
 >     }
 
-4. API Call made when a patient accesses homepage of the application
+**4. API Call made when a patient accesses homepage of the application**
 > * URL - /get_doctors
 > * GET Request 
 
@@ -70,7 +70,7 @@
 >         "speciality": "<Speciality of the doctor>",
 >     }
 
-5. API Call made when a patient enters their measurement
+**5. API Call made when a patient enters their measurement**
 > * URL - /create_patient_device_measurement
 > * POST Request 
 
